@@ -7,7 +7,7 @@
 ## 🚀 Building
 
 - **[Beetlix](https://beetlix.com)** — AI platform for social video creators: titles, transcripts, channel audits, content repurposing · [YouTube](https://www.youtube.com/@beetlix-dev)
-- **[Beetlix Swarm](https://swarm.beetlix.com)** — AI dev tool reviews with live pricing & benchmarks · [Beetlix Stack on YouTube](https://www.youtube.com/@BeetlixStack)
+- **[Beetlix Swarm](https://swarm.beetlix.com)** — AI dev tool reviews with live pricing & benchmarks
 - **[Beetlix Nest](https://nest.beetlix.com)** — fintech app reviews, ranked on the numbers
 - **[Retro Arcade: 8-bit Classics](https://play.google.com/store/apps/details?id=com.beetlix.retro_arcade)** — 8-bit arcade mini-games for Android, built solo with Flutter & Flame · on Google Play now 🕹️
 - **[Daily Brain: 5 Min Brain Games](https://play.google.com/store/apps/details?id=com.beetlix.daily_brain)** — five short daily challenges: memory, reaction, pattern, math, visual. Streaks, XP, fully offline. Built solo with Flutter · on Google Play now 🧠
@@ -45,6 +45,8 @@ Plus open-source AI tooling: [CommandKenobi](https://github.com/obiwancenobi/Com
 ## 🎸 When I'm Not Coding
 
 You'll find me playing guitar 🎶 — check out my covers on [YouTube](https://www.youtube.com/@ArifAriyan)!
+
+More on YouTube: [Block Encore](https://www.youtube.com/@blockencore) — concerts, music videos, and movie scenes rebuilt in tiny 3D blocks · [Kantor Sawah](https://www.youtube.com/@KantorSawah) — short animated series about village life in Indonesia
 
 ---
 
