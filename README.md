@@ -2,6 +2,10 @@
 
 👨‍💻 I build AI-assisted engineering workflows | ⚛️ React & Node.js | 📱 Flutter | 🎸 Guitar
 
+Senior Mobile Engineer based in Jakarta, Indonesia. 15+ years shipping mobile apps with Flutter and Kotlin, including 3 years at Grab leading mobile development for merchant-facing products. Full-stack with React, Node.js, and PostgreSQL. I build my own products under [Beetlix](https://beetlix.com).
+
+🌐 [riffcompiler.com](https://riffcompiler.com) · [Projects](https://riffcompiler.com/projects.html) · [Resume](https://riffcompiler.com/resume.html) · [All my Android apps on Google Play](https://play.google.com/store/apps/dev?id=7460213728039981060)
+
 ---
 
 ## 🚀 Building
